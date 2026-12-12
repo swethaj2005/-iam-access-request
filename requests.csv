@@ -1,0 +1,3 @@
+request_id,employee_name,application,request_type,business_justification,status,manager_decision,date
+REQ20261212131413,	Priya Sharma,CRM,Grant,	I need CRM access to manage customer information and update customer records as part of my work.,Provisioned,Manager,
+REQ20261212132430,	Rahul Kumar,Portfolio Viewer,Grant,I need access to view portfolio reports for my assigned work.,Rejected,Manager,2026-12-12 13:24:30

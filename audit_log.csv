@@ -1,0 +1,6 @@
+timestamp,request_id,employee_name,action,performed_by,details
+REQ20261212131413,Request Submitted,	Priya Sharma,2026-12-12 13:14:13
+REQ20261212131413,Request Approved,Manager,2026-12-12 13:23:10
+REQ20261212132430,Request Submitted,	Rahul Kumar,2026-12-12 13:24:30
+REQ20261212132430,Request Rejected,Manager,2026-12-12 13:24:45
+REQ20261212131413,Access Provisioned,SWETHA,2026-12-12 13:32:46
